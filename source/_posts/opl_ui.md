@@ -5,6 +5,8 @@ tags:
 - 教程
 - 工具
 ---
+使用方法见：[使用方法](#使用方法)
+
 ## 下载
 
 原生支持 win10-win11，win10以下版本需要另外安装[.NET Framework 4.7.2](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net472)
@@ -60,6 +62,8 @@ sudo curl -k -o opl_lu.sh "https://file.gldhn.top/file/opl_lu.sh" && sudo bash .
 MC-<a href="https://minecraft.net"><img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/Global-Header_MCCB-Logo_300x51.svg" title="MC" style="width: 100px;"></a>使用看[这里](/2024/04/22/opl_mc/)，其他的也可以参考
 
 **注意，是连接的添加隧道，不是被连接的！！**
+
+组网2详细见：[OPL组网2使用教程](/2026/07/02/opl_zw2/)
 
 # 常见问题
 
