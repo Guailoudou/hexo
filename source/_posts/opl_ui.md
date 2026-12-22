@@ -32,9 +32,11 @@ tags:
 
 ### 下载源2 win：
 
-- 免安装版：[OPL联机工具UI.zip](https://file.gldhn.top/file/OPL联机工具UI.zip)
+<!-- - 免安装版：[OPL联机工具UI.zip](https://file.gldhn.top/file/OPL联机工具UI.zip) -->
 - 单文件版：[OPL_WpfApp.exe](https://file.gldhn.top/file/OPL_WpfApp.exe)
-- 安装包：[OPL_Setup.msi](https://file.gldhn.top/file/OPL_Setup.msi)
+
+为缓解下载流量压力，现直链下载只提供体积最小的单文件版，包含所有组件的压缩包版本和安装包版，现只在网盘提供。首次运行时会自动下载所需的组件。
+<!-- - 安装包：[OPL_Setup.msi](https://file.gldhn.top/file/OPL_Setup.msi) -->
 
 ### 多平台控制台版（测试）
 注意，该版本使用方法和以前控制台版类似
